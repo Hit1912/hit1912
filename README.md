@@ -11,7 +11,7 @@ Aspiring Full-Stack Developer
 
 ### 💡 About Me
 
-- 🎓 My final year Attendance Management System
+- 🎓 My final year project : Attendance Management System
 - 📧 Reach me at: hitdungrani39@gmail.com
   
 ---
